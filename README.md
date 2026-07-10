@@ -1,15 +1,87 @@
-# 💫 About Me:
-Aspiring Data Analyst | MCA - Data Science<br>I enjoy transforming raw data into actionable insights using Python, SQL, Excel, and Power BI.<br>Currently building end-to-end data analytics projects and strengthening my analytical skills.
+# Hi, I'm Ayush Kumar Srivastav 👋
 
+MCA (Data Science) graduate passionate about transforming data into business decisions. I have analyzed 53,000+ records across finance, retail, and telecom domains, built 3+ end-to-end analytics projects, and developed interactive KPI dashboards to solve real-world business problems.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AyushKumarSrivas&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AyushKumarSrivas&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AyushKumarSrivas&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+My expertise includes SQL, Python, Power BI, Microsoft Excel, DAX, MySQL, SQL Server, Pandas, NumPy, Matplotlib, and Seaborn, with hands-on experience in ETL, Data Modeling, Data Validation, Business Intelligence, MIS Reporting, Dashboard Development, Statistical Analysis, and Machine Learning.
+
+Currently seeking opportunities where I can leverage analytics to deliver measurable business impact through data-driven decision-making.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=AyushKumarSrivas&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Technical Skills
+
+**Programming:** Python, SQL
+
+**Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn
+
+**Business Intelligence:** Power BI, DAX, Power Query
+
+**Databases:** MySQL, SQL Server
+
+**Excel:** Pivot Tables, XLOOKUP, VLOOKUP, Conditional Formatting
+
+**Analytics:** Exploratory Data Analysis (EDA), Data Cleaning, Data Validation, KPI Reporting, MIS Reporting, Business Reporting, Dashboard Development, Data Storytelling
+
+**Data Modeling:** Star Schema, Snowflake Schema, Fact & Dimension Tables, ETL
+
+**Statistics:** Hypothesis Testing, A/B Testing, Correlation Analysis, Descriptive & Inferential Statistics
+
+**Machine Learning:** Logistic Regression, Decision Tree, Random Forest, XGBoost
+
+**Tools:** Git, GitHub, Jupyter Notebook
+
+---
+
+## 📌 Featured Projects
+
+### 💳 Credit Risk & Loan Portfolio Analysis Dashboard
+
+**SQL • Power BI • Excel • DAX**
+
+* Analyzed **38,000+** loan records to evaluate portfolio performance and credit risk.
+* Built interactive KPI dashboards for loan applications, funded amount, repayments, interest rates, and DTI.
+* Classified **86.2% Good Loans** and **13.8% Bad Loans**, enabling faster risk assessment and lending decisions.
+
+---
+
+### 📉 Customer Churn Prediction & Retention Analytics
+
+**Python • Machine Learning • EDA**
+
+* Built predictive models achieving **85–90% accuracy** using Logistic Regression and Random Forest.
+* Performed feature engineering, data preprocessing, and model evaluation.
+* Identified major churn drivers and recommended targeted customer retention strategies.
+
+---
+
+### 🛒 Retail Sales Performance Analytics & Business Reporting
+
+**Python • Pandas • Matplotlib**
+
+* Analyzed **8,000+** retail transactions to evaluate sales performance and customer behavior.
+* Identified high-performing product categories contributing to over **30% of total revenue**.
+* Delivered actionable recommendations for inventory optimization and business growth.
+
+---
+
+## 🎯 Current Focus
+
+* Advanced SQL
+* Power BI Dashboard Development
+* Business Analytics
+* Data Storytelling
+* Real-world Analytics Projects
+
+---
+
+## 📫 Connect With Me
+
+📧 Email: [ayusrivastav9@gmail.com](mailto:ayusrivastav9@gmail.com)
+
+💼 LinkedIn: www.linkedin.com/in/ayush-kumar-srivastav-ba7230230
+
+
+
+---
+
+⭐ Thanks for visiting my profile. Feel free to explore my repositories and connect with me.
